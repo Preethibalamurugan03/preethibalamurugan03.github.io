@@ -4,3 +4,4 @@ Extract and open index.html locally. For GitHub Pages, upload the contents of th
 
 Academic work is now directly on the homepage. SPAD competition award is self-reported; exact rank needs confirmation. Review all professional descriptions, photographs, prototype links and metrics for external disclosure before publishing. Academic results have not been independently reproduced.
 # preethibalamurugan.github.io
+# preethibalamurugan.github.io
